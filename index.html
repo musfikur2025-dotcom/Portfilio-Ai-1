@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Musfikur Rahman Sifat | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#3E6FF4;--d:#0f2231;--t:#566573;--bg:#f6f8fc;--w:#fff;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Poppins,'Hind Siliguri',sans-serif;color:var(--d);background:var(--bg);line-height:1.6}
+body.bn{font-family:'Hind Siliguri',Poppins,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+section{padding:80px 6%}.alt{background:var(--w)}
+h2.st{text-align:center;color:var(--p);font-size:1.9rem;margin-bottom:8px}
+h2.st:after{content:"";display:block;width:44px;height:3px;background:var(--p);margin:6px auto 0;border-radius:3px}
+.sub{text-align:center;color:var(--t);font-size:.9rem;margin:10px auto 30px;max-width:640px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:#fffffff2;backdrop-filter:blur(8px);box-shadow:0 2px 12px #0001;display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:62px}
+.logo{display:flex;gap:8px;align-items:center;font-weight:700}.logo i{background:var(--p);color:#fff;width:28px;height:28px;border-radius:7px;display:grid;place-items:center;font-style:normal}
+nav{display:flex;gap:22px}nav a{font-size:.82rem;font-weight:500;padding:4px 0;border-bottom:2px solid transparent}nav a.on{color:var(--p);border-color:var(--p)}
+.lang{background:#eef2fb;border-radius:20px;padding:4px;display:flex;gap:2px}.lang button{background:none;border-radius:16px;padding:3px 12px;font-size:.78rem;font-weight:600;color:var(--t)}.lang button.on{background:var(--p);color:#fff}
+@media(max-width:760px){nav{position:fixed;bottom:0;left:0;right:0;background:#fff;justify-content:space-around;padding:10px 4px;gap:0;box-shadow:0 -2px 12px #0002;z-index:50}nav a{font-size:.7rem}.logo span{display:none}body{padding-bottom:50px}}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding-top:100px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .ph{order:-1}}
+.badge{display:inline-block;background:#e8eefe;color:var(--p);font-size:.75rem;font-weight:600;padding:5px 12px;border-radius:20px}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:14px 0 6px}.hero h1 b{color:var(--p)}
+.role{font-size:1.5rem;font-weight:600;min-height:2.2rem}.role:after{content:"|";color:var(--p);animation:bl 1s infinite}@keyframes bl{50%{opacity:0}}
+.hero p{color:var(--t);max-width:460px;margin:10px 0 22px}
+.btn{background:var(--p);color:#fff;padding:12px 24px;border-radius:9px;font-weight:600;font-size:.9rem;display:inline-block;box-shadow:0 8px 20px #3e6ff44d}.btn.g{background:#eef2fb;color:var(--d);box-shadow:none;margin-left:8px}
+.soc{display:flex;gap:16px;margin-top:22px;font-weight:700}.soc a:hover{color:var(--p)}
+.ph{text-align:center}.blob{width:min(340px,80vw);aspect-ratio:1;margin:auto;background:var(--p);overflow:hidden;animation:mo 8s ease-in-out infinite;box-shadow:0 20px 50px #3e6ff455}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;cursor:zoom-in}
+@keyframes mo{0%,100%{border-radius:63% 37% 54% 46%/55% 48% 52% 45%}50%{border-radius:40% 60% 40% 60%/60% 40% 60% 40%}}
+.sm{font-size:.72rem;background:#e8eefe;color:var(--p);padding:6px 12px;border-radius:8px;font-weight:600;margin:14px 3px 0}.sm.o{background:#eef0f4;color:var(--t)}
+.about{display:grid;grid-template-columns:300px 1fr;gap:40px;max-width:980px;margin:auto;align-items:center}@media(max-width:760px){.about{grid-template-columns:1fr}}
+.about .pic{border-radius:14px;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 2px var(--p);aspect-ratio:4/5}.pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.about h3{font-size:1.3rem;margin-bottom:10px}.about p{color:var(--t);font-size:.92rem;margin-bottom:10px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.mini div{background:var(--w);border-radius:10px;padding:12px;box-shadow:0 2px 12px #0001;font-size:.78rem}.mini b{display:block;font-size:.84rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{background:var(--w);border-radius:var(--r);overflow:hidden;box-shadow:0 4px 18px #0e22310f;transition:.3s;position:relative}.card:hover{transform:translateY(-5px)}
+.card .th{height:150px;background:var(--p);cursor:zoom-in;position:relative}.card .th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.tag{position:absolute;top:8px;left:8px;background:#fff;color:var(--p);font-size:.68rem;font-weight:600;padding:2px 9px;border-radius:12px}
+.card .bd{padding:14px}.card h4{font-size:.95rem}.card small{color:var(--p);font-weight:600;font-size:.75rem;display:block}.card p{font-size:.78rem;color:var(--t);margin-top:4px}
+.up{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}.up button,.fl button{background:#eef2fb;color:var(--p);font-size:.76rem;font-weight:600;padding:7px 14px;border-radius:8px}.up .a{background:var(--p);color:#fff}
+.skills{max-width:780px;margin:auto}.sk{background:var(--w);border-radius:10px;padding:12px 16px;margin-bottom:12px;box-shadow:0 2px 10px #0001;font-size:.88rem;font-weight:600}
+.sk div.l{display:flex;justify-content:space-between}.bar{height:5px;background:#e6ebf5;border-radius:5px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--p);border-radius:5px;transition:width 1.4s}
+.fl{display:flex;gap:8px;justify-content:center;margin-bottom:24px;flex-wrap:wrap}.fl .on{background:var(--p);color:#fff}
+.pj{height:130px;color:#fff;display:grid;place-items:center;text-align:center;font-weight:600;font-size:.95rem;padding:10px;background:linear-gradient(135deg,#2c5ee8,#5b3fd0)}
+.pj.n{background:linear-gradient(135deg,#0ea5e9,#2563eb)}.pj.i{background:linear-gradient(135deg,#0f2231,#3E6FF4)}
+.cvbox{max-width:800px;margin:auto;background:var(--w);border-radius:var(--r);padding:30px;box-shadow:0 4px 18px #0001}
+.cv h3{font-size:1.5rem}.cv h5{color:var(--p);border-bottom:2px solid #e8eefe;margin:16px 0 6px;font-size:.9rem;text-transform:uppercase}.cv p,.cv li{font-size:.86rem;color:#34495e}.cv ul{padding-left:18px}
+.cvb{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.ct{display:grid;grid-template-columns:1fr 1.6fr;gap:20px;max-width:960px;margin:auto}@media(max-width:760px){.ct{grid-template-columns:1fr}}
+.ci{background:var(--w);padding:14px 16px;border-radius:10px;margin-bottom:12px;box-shadow:0 2px 10px #0001;font-size:.82rem}.ci b{display:block}
+form{background:var(--w);padding:20px;border-radius:var(--r);box-shadow:0 2px 12px #0001}input,textarea{width:100%;padding:12px;border:1px solid #d8dfec;border-radius:8px;margin-bottom:12px;font:inherit;font-size:.88rem}
+footer{background:var(--d);color:#fff;text-align:center;padding:40px 6%}footer small{opacity:.7}
+.rv{opacity:0;transform:translateY(30px);transition:.8s}.rv.in{opacity:1;transform:none}
+#top{position:fixed;right:18px;bottom:96px;background:var(--p);color:#fff;width:40px;height:40px;border-radius:10px;opacity:0;pointer-events:none;transition:.3s;z-index:40}#top.s{opacity:1;pointer-events:auto}
+.mod{position:fixed;inset:0;background:#000d;z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px;color:#fff;text-align:center}.mod.o{display:flex}
+.mod img{max-width:96%;max-height:74vh;transition:transform .3s;cursor:zoom-in;border-radius:8px}.mod img.z{transform:scale(1.8);cursor:zoom-out}
+.mod .x{position:absolute;top:14px;right:18px;background:#fff3;color:#fff;font-size:1.4rem;width:40px;height:40px;border-radius:50%}
+#cvm{background:#fff;color:var(--d);overflow:auto;justify-content:flex-start;text-align:left;align-items:stretch}#cvm .x{background:#eef2fb;color:var(--d)}
+#cvm .cv [contenteditable]{outline:1px dashed #3E6FF466;padding:2px}
+#aiw{position:fixed;right:16px;bottom:62px;z-index:60;font-size:.85rem}@media(min-width:761px){#aiw{bottom:16px}}
+#aib{width:56px;height:56px;border-radius:50%;background:var(--p);color:#fff;font-size:1.5rem;box-shadow:0 0 0 6px #3e6ff433;float:right}
+#aip{display:none;width:min(360px,calc(100vw - 32px));height:min(520px,70vh);background:#fff;border-radius:16px;box-shadow:0 10px 40px #0004;flex-direction:column;overflow:hidden;margin-bottom:10px}#aip.o{display:flex}
+.ah{background:linear-gradient(90deg,#3E6FF4,#0f2231);color:#fff;padding:12px;display:flex;gap:6px;align-items:center}.ah div{flex:1;line-height:1.2}.ah small{opacity:.8;font-size:.7rem}.ah button{background:#fff3;color:#fff;width:30px;height:30px;border-radius:8px}
+.tn{font-size:.7rem;padding:2px;border-radius:6px;border:0;background:#fff3;color:#fff;max-width:74px}.tn option{color:#000}
+#msgs{flex:1;overflow:auto;padding:12px;background:#f8f9fd;display:flex;flex-direction:column;gap:8px}
+.m{max-width:85%;padding:9px 12px;border-radius:12px;background:#fff;box-shadow:0 1px 6px #0001;white-space:pre-line}.m.u{align-self:flex-end;background:var(--p);color:#fff}
+.qa{display:flex;gap:6px;overflow:auto;padding:8px;background:#fff}.qa button{white-space:nowrap;background:#e8eefe;color:var(--p);padding:6px 11px;border-radius:16px;font-size:.74rem;font-weight:600}
+.ia{display:flex;gap:6px;padding:8px;background:#fff}.ia input{margin:0;flex:1;padding:9px}.ia button{background:var(--p);color:#fff;border-radius:8px;padding:0 14px}
+#bub{position:absolute;right:0;bottom:68px;width:230px;background:#fff;border-radius:12px;box-shadow:0 4px 20px #0003;padding:10px;font-size:.74rem}#bub button{background:var(--p);color:#fff;border-radius:6px;font-size:.7rem;padding:4px 10px;margin-top:4px}
+@media print{body>*:not(#cvm){display:none!important}#cvm{position:static;display:block!important}#cvm .x,.cvb{display:none}}
+</style></head><body>
+<header><a class="logo" href="#home"><i>S</i><span>Sifat .</span></a>
+<nav id="nav"><a href="#home" class="on" data-i="n_home"></a><a href="#about" data-i="n_about"></a><a href="#certs" data-i="n_certs"></a><a href="#skills" data-i="n_skills"></a><a href="#work" data-i="n_work"></a><a href="#cv" data-i="n_cv"></a><a href="#contact" data-i="n_contact"></a></nav>
+<div class="lang">🌐<button data-l="en" class="on">EN</button><button data-l="bn">বাংলা</button></div></header>
+
+<section id="home" class="hero"><div><span class="badge" data-i="badge"></span><h1><span data-i="hi"></span><br><b data-i="name"></b></h1><div class="role" id="role"></div><p data-i="hero_p"></p>
+<a class="btn" href="#contact" data-i="contact_me"></a><button class="btn g" id="salamBtn" data-i="voice_btn"></button>
+<div class="soc"><a href="#">in</a><a href="#">GitHub</a><a href="mailto:musfikurrahmansifat@gmail.com">✉</a></div></div>
+<div class="ph"><div class="blob"><img id="hp" data-img="profile" src="assets/17915.jpg" alt="Sifat"></div>
+<button class="sm" onclick="pick('profile')" data-i="up_photo"></button><button class="sm o" onclick="reset('profile')" data-i="reset"></button></div></section>
+
+<section id="about" class="alt"><h2 class="st" data-i="n_about"></h2><div class="about rv"><div class="pic"><img data-img="profile" src="assets/17915.jpg" alt=""></div><div>
+<h3 data-i="about_h"></h3><p data-i="about_p1"></p><p data-i="about_p2"></p>
+<div class="mini"><div><b>NSDA Level-3</b><span data-i="m1"></span></div><div><b>CST Dept.</b>IST (2022–23)</div><div><b>Dhaka, BD</b>Keraniganj</div></div></div></div></section>
+
+<section id="certs"><h2 class="st" data-i="certs_h"></h2><p class="sub" data-i="certs_p"></p>
+<div class="up"><button onclick="pick('nsda_en')">⬆ NSDA (EN)</button><button onclick="pick('nsda_bn')">⬆ NSDA (BN)</button><button onclick="pick('id')">⬆ IST ID</button><button onclick="pick('ece')">⬆ ECE Day</button><button onclick="pick('profile')">⬆ Photo</button><button class="a" onclick="resetAll()" data-i="reset_all"></button></div>
+<div class="grid" id="cg"></div></section>
+
+<section id="skills" class="alt"><h2 class="st" data-i="n_skills"></h2><p class="sub" data-i="sk_p"></p><div class="skills" id="sk"></div></section>
+
+<section id="work"><h2 class="st" data-i="n_work"></h2><div class="fl" id="fl"><button class="on" data-f="all" data-i="f_all"></button><button data-f="web" data-i="f_web"></button><button data-f="iot" data-i="f_iot"></button><button data-f="net" data-i="f_net"></button></div><div class="grid" id="pg"></div></section>
+
+<section id="cv" class="alt"><h2 class="st" data-i="n_cv"></h2><div class="cvbox rv"><div class="cv" id="cvv"></div>
+<div class="cvb"><button class="btn" onclick="openCV()" data-i="cv_open"></button><button class="btn g" onclick="window.print()" data-i="cv_print"></button></div></div></section>
+
+<section id="contact"><h2 class="st" data-i="n_contact"></h2><p class="sub" data-i="ct_p"></p><div class="ct"><div>
+<div class="ci"><b data-i="loc"></b>Keraniganj, Dhaka, Bangladesh</div><div class="ci"><b>Email</b>musfikurrahmansifat@gmail.com</div><div class="ci"><b>NSDA</b>Level-3 • Web Design &amp; Dev</div></div>
+<form id="cf"><input id="fn" required data-ph="ph_name"><input id="fe" type="email" required data-ph="ph_email"><textarea id="fm" rows="5" required data-ph="ph_msg"></textarea><button class="btn" data-i="send"></button></form></div></section>
+<footer><h3>Musfikur Rahman Sifat</h3><small>© 2026 Musfikur Rahman Sifat.</small></footer>
+
+<button id="top" onclick="scrollTo(0,0)">↑</button>
+<div class="mod" id="lb"><button class="x" onclick="closeM()">×</button><img id="lbi" onclick="this.classList.toggle('z')"><h3 id="lbt"></h3><p id="lbd" style="font-size:.85rem;opacity:.85"></p></div>
+<div class="mod" id="cvm"><button class="x" onclick="closeM()">×</button><div style="max-width:800px;margin:20px auto;width:100%"><div class="cvb" style="margin:0 0 14px"><button class="btn" onclick="saveCV()" data-i="cv_save"></button><button class="btn g" onclick="window.print()">PDF / Print</button><button class="btn g" onclick="dl('html')">.html</button><button class="btn g" onclick="dl('txt')">.txt</button></div><p style="font-size:.75rem;color:#888;margin-bottom:8px" data-i="cv_hint"></p><div class="cv" id="cve" contenteditable="true"></div></div></div>
+<input type="file" id="fi" accept="image/*" hidden>
+
+<div id="aiw"><div id="bub"><button onclick="this.parentNode.remove()" style="float:right;background:none;color:#888">×</button><b>Assalamu Alaikum! 👋</b><br><span data-i="bub"></span><br><button onclick="openAI();salam()" data-i="start_tour"></button></div>
+<div id="aip"><div class="ah"><div><b data-i="ai_t"></b><br><small data-i="ai_s"></small></div><select class="tn" id="tone" title="Tone"><option value="sweet">🌸 Sweet</option><option value="gentle">🍃 Gentle</option><option value="normal">Normal</option></select><button id="mute" onclick="toggleMute()">🔊</button><button onclick="salam()">↻</button><button onclick="closeAI()">×</button></div>
+<div id="msgs"></div><div class="qa" id="qa"></div><div class="ia"><input id="q" data-ph="ai_ph"><button onclick="ask()">➤</button></div></div><button id="aib" onclick="openAI()">🤖</button></div>
+
+<script>
+/* ===== CONFIG: real AI backend (optional). Set your own proxy URL that accepts {message,lang} and returns {reply}. Never put API keys in this file. ===== */
+const CONFIG={CHAT_URL:"",TTS_URL:""};
+const T={en:{n_home:"Home",n_about:"About",n_certs:"Certificates",n_skills:"Skills",n_work:"Work",n_cv:"CV",n_contact:"Contact",badge:"NSDA Level-3 Certified Web Developer",hi:"Hi, I'am",name:"Musfikur Rahman Sifat",hero_p:"Computer Science & Technology (CST) student at IST and NSDA-certified Web Designer & Developer crafting responsive websites, IoT systems, and enterprise networks.",contact_me:"Contact Me",voice_btn:"🔊 AI Voice Salam & Guide",up_photo:"⬆ Upload Profile Photo",reset:"↺ Reset",about_h:"I'am Musfikur Rahman Sifat",about_p1:"I am a Computer Science and Technology (CST) student pursuing a Diploma in Engineering at the Institute of Science and Technology (IST) under the Bangladesh Technical Education Board (Session: 2022–23, Roll: 228503).",about_p2:"Certified by the National Skills Development Authority (NSDA) in Web Design & Development for Freelancing (Level-3), I build responsive web applications, IoT hardware systems, and structured network topologies.",m1:"360 Hours Certified",certs_h:"Certificates & Credentials",certs_p:"Click any certificate or ID card to view it full-screen, or upload/replace images directly below.",reset_all:"Reset All",sk_p:"Combining NSDA-certified front-end web development with backend fundamentals, networking, and embedded IoT engineering.",f_all:"All",f_web:"Web Dev",f_iot:"IoT & Hardware",f_net:"Networking",cv_open:"Open Full-Screen CV / Edit",cv_print:"Print / Save PDF",cv_save:"Save changes",cv_hint:"Click any text below to edit it.",ct_p:"Have a website project, IoT/networking task, or collaboration inquiry? Send a message below.",loc:"Location",ph_name:"Your Name",ph_email:"Your Email",ph_msg:"Write your message…",send:"Send Message ➤",bub:"Welcome to Sifat's portfolio! Tap here to hear Salam & get guided.",start_tour:"Listen & Start Tour",ai_t:"Sifat's AI Assistant",ai_s:"Online • Salam & Tour Guide",ai_ph:"Ask about Sifat, NSDA, skills…",view:"View Details →",
+roles:["Web Developer","Network Engineer","IoT Developer","Freelancer"],
+salam:"Assalamu Alaikum wa Rahmatullahi wa Barakatuhu! Welcome to Musfikur Rahman Sifat's portfolio. I am your AI guide. Ask me anything, or tap a button below.",
+qa:[["🧭 Tour","tour"],["👤 Who is Sifat?","about"],["🏅 NSDA","certs"],["💻 Skills","skills"],["🗂 Projects","work"],["📄 CV","cv"]],
+ans:{about:"Musfikur Rahman Sifat is a CST diploma student at IST under BTEB (2022–23, Roll 228503) and an NSDA-certified web designer & developer, based in Keraniganj, Dhaka.",certs:"Sifat holds the NSDA National Skills Certificate in Web Design and Development for Freelancing, Level-3 (360 hours, BNQF). Reg: REG-ICT-WDDF-L3-002894, Serial: NSC-ICT-WDDF-L3-003026, valid until 21-05-2031. He also has a 6th ECE Day 2025 participation certificate from ECRCIST.",skills:"His skills: HTML5, CSS3, JavaScript, PHP, cPanel, GitHub Pages, computer networking (IPv4 subnetting, VLAN, DHCP, NAT, Cisco Packet Tracer) and IoT with ESP8266 NodeMCU, C and Google Sheets.",work:"Projects include a real-estate website, an RFID smart attendance system (ESP8266 + Google Sheets), a VLAN/DHCP/NAT network lab, an e-commerce UI, this bilingual AI portfolio and an IoT telemetry dashboard.",cv:"Opening Sifat's CV for you.",contact:"You can email Sifat at musfikurrahmansifat@gmail.com, or use the form below.",tour:"Let's start! First, About me; then Certificates, Skills, Projects, CV and Contact. I'll scroll for you.",none:"I'm not sure about that. You can ask me about Sifat's education, NSDA certificate, skills, projects, CV or contact."},
+cv:{h:"Musfikur Rahman Sifat",s:"Web Designer & Developer | NSDA Level-3 Certified",c:"Keraniganj, Dhaka, Bangladesh · musfikurrahmansifat@gmail.com",e:"Education",ev:["Diploma in Engineering in Computer Science & Technology (CST), Institute of Science and Technology (IST), BTEB — Session 2022–23, Roll 228503"],ce:"Certifications",cv:["NSDA National Skills Certificate — Web Design and Development for Freelancing, Level-3 (360 hrs), BNQF. Reg: REG-ICT-WDDF-L3-002894, Serial: NSC-ICT-WDDF-L3-003026. Published 22-05-2026, valid until 21-05-2031","Certificate of Participation — 6th ECE Day 2025, ECRCIST, IST (11 October 2025)"],sk:"Technical Skills",skv:["HTML5, CSS3, JavaScript, PHP, cPanel, GitHub Pages","Networking: IPv4 subnetting, VLAN, DHCP, NAT, Cisco Packet Tracer","IoT: ESP8266 NodeMCU V3, C, Google Sheets"]}},
+bn:{n_home:"হোম",n_about:"পরিচিতি",n_certs:"সনদ",n_skills:"দক্ষতা",n_work:"কাজ",n_cv:"সিভি",n_contact:"যোগাযোগ",badge:"NSDA লেভেল-৩ সনদপ্রাপ্ত ওয়েব ডেভেলপার",hi:"হ্যালো, আমি",name:"মুসফিকুর রহমান সিফাত",hero_p:"আইএসটি-র কম্পিউটার সায়েন্স অ্যান্ড টেকনোলজি (CST) শিক্ষার্থী এবং NSDA সনদপ্রাপ্ত ওয়েব ডিজাইনার ও ডেভেলপার—রেসপন্সিভ ওয়েবসাইট, আইওটি সিস্টেম ও নেটওয়ার্ক তৈরি করি।",contact_me:"যোগাযোগ করুন",voice_btn:"🔊 এআই ভয়েস সালাম ও গাইড",up_photo:"⬆ প্রোফাইল ছবি আপলোড",reset:"↺ রিসেট",about_h:"আমি মুসফিকুর রহমান সিফাত",about_p1:"আমি বাংলাদেশ কারিগরি শিক্ষা বোর্ডের অধীনে ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজি (IST)-এ কম্পিউটার সায়েন্স অ্যান্ড টেকনোলজিতে ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং-এর শিক্ষার্থী (সেশন: ২০২২–২৩, রোল: ২২৮৫০৩)।",about_p2:"জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ (NSDA) থেকে ফ্রিল্যান্সিংয়ের জন্য ওয়েব ডিজাইন ও ডেভেলপমেন্টে (লেভেল-৩) সনদপ্রাপ্ত; আমি রেসপন্সিভ ওয়েব অ্যাপ, আইওটি হার্ডওয়্যার ও নেটওয়ার্ক টপোলজি তৈরি করি।",m1:"৩৬০ ঘণ্টার সনদ",certs_h:"সনদ ও যোগ্যতা",certs_p:"যেকোনো সনদ বা আইডি কার্ডে ক্লিক করে ফুল-স্ক্রিনে দেখুন, অথবা নিচ থেকে ছবি আপলোড/পরিবর্তন করুন।",reset_all:"সব রিসেট",sk_p:"NSDA-সনদপ্রাপ্ত ফ্রন্টএন্ড ওয়েব ডেভেলপমেন্ট, ব্যাকএন্ড বেসিক, নেটওয়ার্কিং ও এম্বেডেড আইওটি ইঞ্জিনিয়ারিং।",f_all:"সব",f_web:"ওয়েব ডেভ",f_iot:"আইওটি ও হার্ডওয়্যার",f_net:"নেটওয়ার্কিং",cv_open:"ফুল-স্ক্রিন সিভি / এডিট",cv_print:"প্রিন্ট / পিডিএফ",cv_save:"পরিবর্তন সংরক্ষণ",cv_hint:"নিচের যেকোনো লেখায় ক্লিক করে এডিট করুন।",ct_p:"ওয়েবসাইট প্রজেক্ট, আইওটি/নেটওয়ার্কিং কাজ বা সহযোগিতার জন্য বার্তা পাঠান।",loc:"ঠিকানা",ph_name:"আপনার নাম",ph_email:"আপনার ইমেইল",ph_msg:"আপনার বার্তা লিখুন…",send:"বার্তা পাঠান ➤",bub:"সিফাতের পোর্টফোলিওতে স্বাগতম! সালাম শুনতে ও গাইড পেতে এখানে চাপুন।",start_tour:"শুনুন ও ট্যুর শুরু করুন",ai_t:"সিফাতের এআই অ্যাসিস্ট্যান্ট",ai_s:"অনলাইন • সালাম ও ট্যুর গাইড",ai_ph:"সিফাত, NSDA, দক্ষতা সম্পর্কে জিজ্ঞাসা করুন…",view:"বিস্তারিত →",
+roles:["ওয়েব ডেভেলপার","নেটওয়ার্ক ইঞ্জিনিয়ার","আইওটি ডেভেলপার","ফ্রিল্যান্সার"],
+salam:"আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহু। মুসফিকুর রহমান সিফাতের পোর্টফোলিওতে আপনাকে স্বাগতম। আমি আপনার এআই গাইড। আপনি যা জানতে চান আমাকে জিজ্ঞাসা করুন, অথবা নিচের বোতামে চাপ দিন।",
+qa:[["🧭 ট্যুর","tour"],["👤 সিফাত কে?","about"],["🏅 NSDA","certs"],["💻 দক্ষতা","skills"],["🗂 প্রজেক্ট","work"],["📄 সিভি","cv"]],
+ans:{about:"মুসফিকুর রহমান সিফাত IST-এ BTEB-এর অধীনে CST ডিপ্লোমা শিক্ষার্থী (২০২২–২৩, রোল ২২৮৫০৩) এবং NSDA সনদপ্রাপ্ত ওয়েব ডিজাইনার ও ডেভেলপার। তিনি ঢাকার কেরানীগঞ্জে থাকেন।",certs:"সিফাত ফ্রিল্যান্সিংয়ের জন্য ওয়েব ডিজাইন ও ডেভেলপমেন্টে NSDA লেভেল-৩ (৩৬০ ঘণ্টা, BNQF) সনদ পেয়েছেন। রেজি: REG-ICT-WDDF-L3-002894, সিরিয়াল: NSC-ICT-WDDF-L3-003026, মেয়াদ ২১-০৫-২০৩১ পর্যন্ত। এছাড়া ECRCIST-এর ৬ষ্ঠ ECE Day ২০২৫-এর অংশগ্রহণ সনদও আছে।",skills:"তার দক্ষতা: HTML5, CSS3, JavaScript, PHP, cPanel, GitHub Pages, কম্পিউটার নেটওয়ার্কিং (IPv4 সাবনেটিং, VLAN, DHCP, NAT, Cisco Packet Tracer) এবং ESP8266 NodeMCU, C ও Google Sheets দিয়ে আইওটি।",work:"প্রজেক্টের মধ্যে আছে রিয়েল-এস্টেট ওয়েবসাইট, RFID স্মার্ট অ্যাটেনডেন্স সিস্টেম, VLAN/DHCP/NAT নেটওয়ার্ক ল্যাব, ই-কমার্স UI, এই দ্বিভাষিক এআই পোর্টফোলিও এবং আইওটি টেলিমেট্রি ড্যাশবোর্ড।",cv:"আপনার জন্য সিফাতের সিভি খুলছি।",contact:"সিফাতকে ইমেইল করুন: musfikurrahmansifat@gmail.com, অথবা নিচের ফর্ম ব্যবহার করুন।",tour:"চলুন শুরু করি! প্রথমে পরিচিতি, তারপর সনদ, দক্ষতা, প্রজেক্ট, সিভি ও যোগাযোগ। আমি স্ক্রল করে দেখাচ্ছি।",none:"এ বিষয়ে আমি নিশ্চিত নই। আপনি সিফাতের শিক্ষা, NSDA সনদ, দক্ষতা, প্রজেক্ট, সিভি বা যোগাযোগ নিয়ে জিজ্ঞাসা করতে পারেন।"},
+cv:{h:"মুসফিকুর রহমান সিফাত",s:"ওয়েব ডিজাইনার ও ডেভেলপার | NSDA লেভেল-৩ সনদপ্রাপ্ত",c:"কেরানীগঞ্জ, ঢাকা, বাংলাদেশ · musfikurrahmansifat@gmail.com",e:"শিক্ষাগত যোগ্যতা",ev:["ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং (কম্পিউটার সায়েন্স অ্যান্ড টেকনোলজি), ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজি (IST), BTEB — সেশন ২০২২–২৩, রোল ২২৮৫০৩"],ce:"সনদসমূহ",cv:["NSDA ন্যাশনাল স্কিলস সার্টিফিকেট — ফ্রিল্যান্সিংয়ের জন্য ওয়েব ডিজাইন ও ডেভেলপমেন্ট, লেভেল-৩ (৩৬০ ঘণ্টা), BNQF। রেজি: REG-ICT-WDDF-L3-002894, সিরিয়াল: NSC-ICT-WDDF-L3-003026। প্রকাশ ২২-০৫-২০২৬, মেয়াদ ২১-০৫-২০৩১","অংশগ্রহণ সনদ — ৬ষ্ঠ ECE Day ২০২৫, ECRCIST, IST (১১ অক্টোবর ২০২৫)"],sk:"কারিগরি দক্ষতা",skv:["HTML5, CSS3, JavaScript, PHP, cPanel, GitHub Pages","নেটওয়ার্কিং: IPv4 সাবনেটিং, VLAN, DHCP, NAT, Cisco Packet Tracer","আইওটি: ESP8266 NodeMCU V3, C, Google Sheets"]}}};
+const IMG={profile:["assets/17915.jpg","Profile Photo","Musfikur Rahman Sifat"],id:["assets/17918.jpg","IST Student ID Card","Institute of Science & Technology (IST)"],nsda_en:["assets/17919.jpg","NSDA Level-3 Certificate (English)","Reg: REG-ICT-WDDF-L3-002894 · Serial: NSC-ICT-WDDF-L3-003026"],ece:["assets/17920.jpg","6th ECE Day 2025 Participation Certificate","ECRCIST, IST · 11 October 2025"],nsda_bn:["assets/17921.jpg","NSDA Level-3 Certificate (Bengali)","Valid until 21-05-2031"]};
+const CARDS=[["nsda_en","NSDA Level-3 (EN)","NSDA National Skills Certificate (English)","Web Design & Development (360 Hours)","Reg: REG-ICT-WDDF-L3-002894. BNQF Level-3.","Verified"],["nsda_bn","NSDA Level-3 (BN)","NSDA National Skills Certificate (Bengali)","Web Design & Development for Freelancing","Serial: NSC-ICT-WDDF-L3-003026. Valid until 21-05-2031.","Verified"],["id","IST • BTEB","Diploma in Engineering (CST) — ID Card","Institute of Science & Technology (IST)","Session 2022–23, Roll No: 228503.","2022–23"],["ece","ECRCIST","6th ECE Day 2025 Certificate","Electronics Communication & Robotics Club","Participation certificate issued 11th October, 2025.","Oct 2025"]];
+const SK=[["HTML5 & Semantic Web",95],["CSS3 & Tailwind CSS",90],["JavaScript (ES6+)",85],["Computer Networking (Cisco Packet Tracer)",85],["IoT & Embedded Systems (ESP8266 / C++)",80],["PHP, MySQL & cPanel Hosting",78]];
+const PJ=[["web","Themar Home & Property","Real Estate Website","Commercial real estate showcase with responsive property cards and live cPanel hosting.",""],["iot","RFID Smart Attendance","ESP8266 + Google Sheets","Automated attendance system built with C++ and real-time cloud logging.","i"],["net","VLAN, DHCP & NAT Topology","Cisco Packet Tracer","Multi-department network architecture configured with VLANs, routing, DHCP and NAT.","n"],["web","Responsive E-Commerce UI","HTML • CSS • JS","Mobile-first storefront interface with interactive filtering and smooth transitions.",""],["web","AI-Guided Portfolio Platform","EN / বাংলা + Voice AI","Bilingual portfolio featuring an AI voice guide, certificate viewer and media uploader.","i"],["iot","Smart Telemetry Dashboard","Microcontroller + Web","Web monitor displaying sensor telemetry and device connectivity status.","i"]];
+let L=localStorage.lang||"en",$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],ty;
+const st=(k,v)=>{try{localStorage.setItem(k,v);return 1}catch(e){alert("Storage full — image too large to save.");return 0}};
+function applyL(){document.documentElement.lang=L;document.body.className=L=="bn"?"bn":"";const t=T[L];
+$$("[data-i]").forEach(e=>e.innerHTML=t[e.dataset.i]);$$("[data-ph]").forEach(e=>e.placeholder=t[e.dataset.ph]);
+$$(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l==L));
+$("#cg").innerHTML=CARDS.map(c=>`<div class="card rv in"><div class="th" onclick="lb('${c[0]}')"><span class="tag">${c[1]}</span><img data-img="${c[0]}" src="${src(c[0])}" alt=""></div><div class="bd"><h4>${c[2]}</h4><small>${c[3]}</small><p>${c[4]}</p><p style="color:#16a34a;font-weight:600">✔ ${c[5]}</p></div></div>`).join("");
+$("#sk").innerHTML=SK.map(s=>`<div class="sk rv"><div class="l"><span>${s[0]}</span><span>${s[1]}%</span></div><div class="bar"><i data-w="${s[1]}"></i></div></div>`).join("");
+filt($("#fl .on").dataset.f);buildCV();$("#qa").innerHTML=t.qa.map(q=>`<button onclick="act('${q[1]}')">${q[0]}</button>`).join("");
+clearInterval(ty);let r=0,c=0,d=0;const R=t.roles;ty=setInterval(()=>{const w=R[r];c+=d?-1:1;$("#role").textContent=w.slice(0,c);if(!d&&c>=w.length){d=1;c=w.length+8}else if(d&&c<=0){d=0;r=(r+1)%R.length}},90);
+if(!$("#msgs").children.length)$("#msgs").innerHTML="";obs()}
+function filt(f){$$("#fl button").forEach(b=>b.classList.toggle("on",b.dataset.f==f));
+$("#pg").innerHTML=PJ.filter(p=>f=="all"||p[0]==f).map(p=>`<div class="card"><div class="pj ${p[4]}"><div>${p[1]}<br><small style="opacity:.8;font-weight:400">${p[2]}</small></div></div><div class="bd"><small>${p[0].toUpperCase()}</small><h4>${p[1]}</h4><p>${p[3]}</p><p style="color:var(--p);font-weight:600">${T[L].view}</p></div></div>`).join("")}
+$("#fl").onclick=e=>e.target.dataset.f&&filt(e.target.dataset.f);
+$$(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;localStorage.lang=L;applyL()});
+/* images */
+const src=k=>localStorage["img:"+k]||IMG[k][0];
+function refImg(){$$("[data-img]").forEach(i=>i.src=src(i.dataset.img))}
+let pk;function pick(k){pk=k;$("#fi").click()}
+$("#fi").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader;r.onload=()=>{if(st("img:"+pk,r.result)||1){IMG[pk]&&($$(`[data-img="${pk}"]`).forEach(i=>i.src=r.result))}};r.readAsDataURL(f);e.target.value=""};
+function reset(k){localStorage.removeItem("img:"+k);refImg()}function resetAll(){Object.keys(IMG).forEach(k=>localStorage.removeItem("img:"+k));refImg()}
+function lb(k){$("#lbi").src=src(k);$("#lbi").className="";$("#lbt").textContent=IMG[k][1];$("#lbd").textContent=IMG[k][2];$("#lb").classList.add("o")}
+document.addEventListener("click",e=>{if(e.target.matches(".blob img,.pic img"))lb("profile")});
+function closeM(){$$(".mod").forEach(m=>m.classList.remove("o"))}document.onkeydown=e=>e.key=="Escape"&&closeM();
+/* CV */
+function cvHTML(c){return`<h3>${c.h}</h3><p><b>${c.s}</b></p><p>${c.c}</p><h5>${c.e}</h5><ul>${c.ev.map(x=>`<li>${x}</li>`).join("")}</ul><h5>${c.ce}</h5><ul>${c.cv.map(x=>`<li>${x}</li>`).join("")}</ul><h5>${c.sk}</h5><ul>${c.skv.map(x=>`<li>${x}</li>`).join("")}</ul>`}
+function buildCV(){$("#cvv").innerHTML=localStorage["cv:"+L]||cvHTML(T[L].cv)}
+function openCV(){$("#cve").innerHTML=$("#cvv").innerHTML;$("#cvm").classList.add("o")}
+function saveCV(){st("cv:"+L,$("#cve").innerHTML);buildCV();alert("✔ Saved")}
+function dl(t){const h=$("#cve").innerHTML,b=new Blob([t=="html"?`<!DOCTYPE html><meta charset=utf-8><body style="font-family:sans-serif;max-width:800px;margin:auto">${h}`:$("#cve").innerText],{type:"text/"+(t=="html"?"html":"plain")}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="Sifat-CV."+t;a.click()}
+/* contact */
+$("#cf").onsubmit=e=>{e.preventDefault();location.href=`mailto:musfikurrahmansifat@gmail.com?subject=${encodeURIComponent("Portfolio message from "+$("#fn").value)}&body=${encodeURIComponent($("#fm").value+"\n\n"+$("#fe").value)}`}
+/* reveal, nav, skills */
+let io;function obs(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");const b=e.target.querySelector("[data-w]");b&&(b.style.width=b.dataset.w+"%")}}),{threshold:.2});$$(".rv").forEach(x=>io.observe(x))}
+onscroll=()=>{$("#top").classList.toggle("s",scrollY>400);let c="home";$$("section").forEach(s=>{if(scrollY+120>=s.offsetTop)c=s.id});$$("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+c))};
+/* ===== AI voice ===== */
+let muted=localStorage.mute=="1",audio,vq=0;
+const TONE={sweet:{p:1.25,r:.9},gentle:{p:1.1,r:.85},normal:{p:1,r:1}};
+function voice(lg){const vs=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lg));
+return vs.find(v=>/google|natural|neural|online/i.test(v.name)&&/female|bangla|bengali|nabanita|tanishaa|bashkar|zira|samantha|aria|jenny/i.test(v.name))||vs.find(v=>/female|natural|google/i.test(v.name))||vs[0]}
+function stopSpeak(){vq++;speechSynthesis.cancel();audio&&audio.pause()}
+async function speak(text){if(muted)return;stopSpeak();const my=vq;const lg=L=="bn"?"bn":"en";
+text=text.replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/gu,"").replace(/https?:\/\/\S+/g,"");
+const parts=text.match(/[^।.!?\n]+[।.!?]?/g)||[text];
+if(CONFIG.TTS_URL){try{const r=await fetch(CONFIG.TTS_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,lang:lg,tone:$("#tone").value})});const b=await r.blob();if(my==vq){audio=new Audio(URL.createObjectURL(b));audio.play();return}}catch(e){}}
+const v=voice(lg);const tn=TONE[$("#tone").value];
+if(v&&"speechSynthesis" in window){for(const s of parts){if(my!=vq)return;await new Promise(res=>{const u=new SpeechSynthesisUtterance(s.trim());u.voice=v;u.lang=v.lang;u.pitch=tn.p;u.rate=tn.r;u.onend=u.onerror=res;speechSynthesis.speak(u)});await new Promise(r=>setTimeout(r,180))}return}
+for(const s of parts){if(my!=vq)return;await new Promise(res=>{audio=new Audio("https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl="+lg+"&q="+encodeURIComponent(s.trim()));audio.playbackRate=tn.r;audio.onended=audio.onerror=res;audio.play().catch(res)})}}
+speechSynthesis.onvoiceschanged=()=>{};
+function add(t,u){const d=document.createElement("div");d.className="m"+(u?" u":"");d.textContent=t;$("#msgs").append(d);$("#msgs").scrollTop=9e9}
+function openAI(){$("#aip").classList.add("o");$("#aib").style.display="none";$("#bub")&&$("#bub").remove();if(!$("#msgs").children.length)salam()}
+function closeAI(){$("#aip").classList.remove("o");$("#aib").style.display="";stopSpeak()}
+function salam(){add(T[L].salam);speak(T[L].salam)}
+$("#salamBtn").onclick=()=>{openAI();if($("#msgs").children.length>1)salam()};
+function toggleMute(){muted=!muted;localStorage.mute=muted?1:0;$("#mute").textContent=muted?"🔇":"🔊";muted&&stopSpeak()}
+$("#mute").textContent=muted?"🔇":"🔊";
+function go(id){const e=document.getElementById(id);e&&e.scrollIntoView({behavior:"smooth"})}
+function reply(t){add(t);speak(t)}
+async function act(k){const t=T[L];if(k=="tour"){reply(t.ans.tour);["about","certs","skills","work","cv","contact"].forEach((s,i)=>setTimeout(()=>go(s),2500+i*3500))}else{reply(t.ans[k]);go(k=="about"?"about":k=="certs"?"certs":k)}if(k=="cv")setTimeout(openCV,800)}
+const KW=[["tour",/tour|guide|ট্যুর|গাইড/i],["cv",/\bcv\b|resume|সিভি/i],["certs",/nsda|certif|সনদ|সার্টিফ|ece|id card|bnqf/i],["skills",/skill|html|css|js|php|network|iot|esp|cisco|দক্ষতা|নেটওয়ার্ক|আইওটি/i],["work",/project|work|প্রজেক্ট|কাজ/i],["contact",/contact|email|mail|phone|hire|যোগাযোগ|ইমেইল/i],["about",/who|about|sifat|education|ist|diploma|btech|bteb|কে|সিফাত|পরিচয়|শিক্ষা|পড়/i]];
+async function ask(){const i=$("#q"),m=i.value.trim();if(!m)return;i.value="";add(m,1);
+if(CONFIG.CHAT_URL){try{const r=await fetch(CONFIG.CHAT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:m,lang:L})});const j=await r.json();return reply(j.reply)}catch(e){}}
+const h=KW.find(k=>k[1].test(m));if(h)act(h[0]);else reply(T[L].ans.none)}
+$("#q").onkeydown=e=>e.key=="Enter"&&ask();
+document.addEventListener("click",()=>{if("speechSynthesis" in window)speechSynthesis.getVoices()},{once:true});
+applyL();onscroll();
+</script></body></html>
